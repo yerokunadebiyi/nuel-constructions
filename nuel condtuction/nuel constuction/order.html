@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nuel Construction Agency</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+     <section id="order" class="dark-section">
+    <h2>Place an Order</h2>
+    <div class="form-box">
+      <input type="text"   id="oName"    placeholder="Your Full Name *"/>
+      <input type="tel"    id="oPhone"   placeholder="Phone Number *"/>
+      <input type="email"  id="oEmail"   placeholder="Email Address"/>
+      <input type="text"   id="oAddress" placeholder="Delivery Address *"/>
+      <select id="oProduct"><option value=""></option>Select a Product</option></select>
+      <input type="number" id="oQty" value="1" min="1" placeholder="Quantity"/>
+      <textarea id="oNotes" placeholder="Extra notes (optional)"></textarea>
+      <button class="btn" onclick="placeOrder()">Confirm Order</button>
+    </div>
+  </section>
+
+  <section id="orders">
+    <h2>Order History</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Name</th><th>Product</th><th>Qty</th><th>Total</th><th>Status</th></tr>
+        </thead>
+        <tbody id="ordersBody">
+          <tr><td colspan="6" class="empty">No orders yet.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</body>
+</html>

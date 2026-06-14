@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nuel Construction Agency</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+<header><div class="logo">N</div><h1><span class="bold">Nuel</span> Construction Agency</h1></header>
+<section id="products">
+  <h2>Our Products</h2>
+  <p class="sub">Tap a product to select it, then confirm your order.</p>
+  <div class="grid" id="grid"></div>
+</section>
+<div id="bar">
+  <div><b id="bc">0 items</b> · Total: <b id="bt">₦0</b></div>
+  <button onclick="openModal()">Review Order →</button>
+</div>
+<div id="overlay" onclick="bgClick(event)">
+  <div id="modal">
+    <div class="handle"></div>
+    <h2>Confirm Order</h2>
+    <div id="rows"></div>
+    <div class="tot"><span>Total</span><strong id="mt">₦0</strong></div>
+    <div class="acts">
+      <button class="cancel" onclick="closeModal()">Back</button>
+      <button class="place" onclick="placeOrder()">Place Order</button>
+    </div>
+  </div>
+</div>
+<div id="toast">✓ Order placed! We'll be in touch.</div>
+<script src="script.js"></script>
+</body>
+</html>
